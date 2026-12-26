@@ -2,15 +2,24 @@
  * @param {number[]} nums
  * @return {number}
  */
-var pivotIndex = function (nums) {
-    let sum = 0;
-    for (let num of nums) sum += num;
+function pivotIndex(nums) {
 
+    // prefix ds initialize
     let left = 0;
-    for (let i = 0; i < nums.length; i++) {
-        let right = sum - left - nums[i];
+    let sum = nums.reduce((prev, curr) => curr + prev, 0);
+    let right = 0;
+
+    if (sum - nums[0] === 0) return 0;
+
+    // treverse the array
+    for (let i = 1; i < nums.length; i++) {
+        // update prefix
+        left += nums[i - 1];
+        right = sum - left - nums[i];
+
+        // check condition
         if (left === right) return i;
-        left += nums[i];
     }
+
     return -1;
-};
+}
