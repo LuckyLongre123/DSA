@@ -4,19 +4,21 @@
  * @return {number}
  */
 var subarraySum = function (nums, k) {
+    // prefix ds initialize
     let sum = 0;
-    let ans = 0;
-
+    let result = 0;
     let map = new Map();
     map.set(0, 1);
 
-    for (let num of nums) {
-        sum += num;
-        let q = sum - k;
-        ans += map.get(q) || 0;
+    // traverse the array
+    for (let i = 0; i < nums.length; i++) {
+        // update the prefix sum
+        sum += nums[i];
 
-        let prevSumPrev = map.get(sum) || 0;
-        map.set(sum, ++prevSumPrev);
+        // condition check and update
+        result += map.get(sum - k) || 0;
+        map.set(sum, (map.get(sum) || 0) + 1);
     }
-    return ans;
-}
+
+    return result;
+};
