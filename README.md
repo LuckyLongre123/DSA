@@ -422,6 +422,7 @@ This repository documents a complete learning path from C++ fundamentals to DSA 
 | [0724-find-pivot-index](https://github.com/LuckyLongre123/DSA/tree/master/0724-find-pivot-index) |
 | [0904-fruit-into-baskets](https://github.com/LuckyLongre123/DSA/tree/master/problems/0904-fruit-into-baskets) |
 | [0918-maximum-sum-circular-subarray](https://github.com/LuckyLongre123/DSA/tree/master/0918-maximum-sum-circular-subarray) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/LuckyLongre123/DSA/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0977-squares-of-a-sorted-array](https://github.com/LuckyLongre123/DSA/tree/master/problems/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/LuckyLongre123/DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/LuckyLongre123/DSA/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
@@ -492,6 +493,7 @@ This repository documents a complete learning path from C++ fundamentals to DSA 
 | [0560-subarray-sum-equals-k](https://github.com/LuckyLongre123/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/LuckyLongre123/DSA/tree/master/problems/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/LuckyLongre123/DSA/tree/master/problems/0904-fruit-into-baskets) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/LuckyLongre123/DSA/tree/master/0974-subarray-sums-divisible-by-k) |
 ## Math
 |  |
 | ------- |
@@ -549,6 +551,7 @@ This repository documents a complete learning path from C++ fundamentals to DSA 
 | [0560-subarray-sum-equals-k](https://github.com/LuckyLongre123/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/LuckyLongre123/DSA/tree/master/problems/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/LuckyLongre123/DSA/tree/master/0724-find-pivot-index) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/LuckyLongre123/DSA/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/LuckyLongre123/DSA/tree/master/1004-max-consecutive-ones-iii) |
 ## Backtracking
 |  |
