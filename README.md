@@ -411,6 +411,7 @@ This repository documents a complete learning path from C++ fundamentals to DSA 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/LuckyLongre123/DSA/tree/master/problems/0026-remove-duplicates-from-sorted-array) |
 | [0046-permutations](https://github.com/LuckyLongre123/DSA/tree/master/problems/0046-permutations) |
 | [0056-merge-intervals](https://github.com/LuckyLongre123/DSA/tree/master/0056-merge-intervals) |
+| [0057-insert-interval](https://github.com/LuckyLongre123/DSA/tree/master/0057-insert-interval) |
 | [0075-sort-colors](https://github.com/LuckyLongre123/DSA/tree/master/problems/0075-sort-colors) |
 | [0078-subsets](https://github.com/LuckyLongre123/DSA/tree/master/problems/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/LuckyLongre123/DSA/tree/master/problems/0088-merge-sorted-array) |
