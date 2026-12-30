@@ -5,41 +5,37 @@
  */
 var insert = function (intervals, newInterval) {
     if (intervals.length === 0) return [newInterval];
+
     let newIntervals = [];
-    let i;
-    for (i = 0; i < intervals.length; i++) {
-        if (intervals[i][0] < newInterval[0])
-            newIntervals.push(intervals[i]);
-        else {
+    let inserted = false;
+    intervals.forEach((el) => {
+        if (!inserted && el[0] >= newInterval[0]) {
             newIntervals.push(newInterval);
-            newIntervals.push(intervals[i++]);
-            break;
+            inserted = true;
         }
-    }
-    if (i === intervals.length) newIntervals.push(newInterval);
-    while (i < intervals.length)
-        newIntervals.push(intervals[i++]);
+        newIntervals.push(el);
+    });
+    if (!inserted) newIntervals.push(newInterval);
 
     return mergeIntervals(newIntervals);
 };
 
-
 function mergeIntervals(intervals) {
+    let [start0, end0] = intervals[0];
     let result = [];
-    let [start1, end1] = intervals[0];
 
     for (let i = 1; i < intervals.length; i++) {
-        let [start2, end2] = intervals[i];
+        let [starti, endi] = intervals[i];
 
-        if (end1 >= start2) {
-            end1 = Math.max(end1, end2);
+        if (end0 >= starti) {
+            end0 = Math.max(end0, endi);
         } else {
-            result.push([start1, end1]);
-            start1 = start2;
-            end1 = end2;
+            result.push([start0, end0]);
+            start0 = starti;
+            end0 = endi;
         }
     }
-    result.push([start1, end1]);
+    result.push([start0, end0]);
 
     return result;
 }
