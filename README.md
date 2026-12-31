@@ -426,6 +426,7 @@ This repository documents a complete learning path from C++ fundamentals to DSA 
 | [0918-maximum-sum-circular-subarray](https://github.com/LuckyLongre123/DSA/tree/master/0918-maximum-sum-circular-subarray) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/LuckyLongre123/DSA/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0977-squares-of-a-sorted-array](https://github.com/LuckyLongre123/DSA/tree/master/problems/0977-squares-of-a-sorted-array) |
+| [0986-interval-list-intersections](https://github.com/LuckyLongre123/DSA/tree/master/0986-interval-list-intersections) |
 | [1004-max-consecutive-ones-iii](https://github.com/LuckyLongre123/DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/LuckyLongre123/DSA/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 ## Two Pointers
@@ -449,6 +450,7 @@ This repository documents a complete learning path from C++ fundamentals to DSA 
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/LuckyLongre123/DSA/tree/master/problems/0581-shortest-unsorted-continuous-subarray) |
 | [0876-middle-of-the-linked-list](https://github.com/LuckyLongre123/DSA/tree/master/problems/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/LuckyLongre123/DSA/tree/master/problems/0977-squares-of-a-sorted-array) |
+| [0986-interval-list-intersections](https://github.com/LuckyLongre123/DSA/tree/master/0986-interval-list-intersections) |
 ## Sorting
 |  |
 | ------- |
@@ -610,4 +612,8 @@ This repository documents a complete learning path from C++ fundamentals to DSA 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/LuckyLongre123/DSA/tree/master/0056-merge-intervals) |
+## Sweep Line
+|  |
+| ------- |
+| [0986-interval-list-intersections](https://github.com/LuckyLongre123/DSA/tree/master/0986-interval-list-intersections) |
 <!---LeetCode Topics End-->
